@@ -88,20 +88,20 @@ const shared = {
         "Integrated Groq Whisper/Llama AI to generate live notes; published to GitHub",
       ],
     },
-    fooddelivery: {
-      name: "Food Delivery App",
-      tech: ["React.js", "Redux", "Tailwind CSS", "React Router"],
-      live: "https://food-delivery-react-omega.vercel.app",
-      bullets: [
-        "Engineered dynamic search and filter system reducing search time by 60% across 100+ restaurant entries",
-      ],
-    },
-    weblm: {
-      name: "Web LLM",
-      tech: ["JavaScript", "WebLLM API"],
+    flood: {
+      name: "Urban Flood Nowcasting (SIH 2026)",
+      tech: ["Python", "FastAPI", "WebSocket", "Docker"],
       live: null,
       bullets: [
-        "Built lightweight AI tool running 3+ LLMs fully offline, reducing cloud API dependency by 100%",
+        "SIH 2026 team-selection project, college internal-round shortlist — 0–3h ensemble flood nowcasting + replay digital twin; FastAPI + WebSocket, Dockerized; provenance-tagged outputs",
+      ],
+    },
+    campus: {
+      name: "Campus Event Ticketing + QR System",
+      tech: ["Node.js", "Express.js", "QR codes", "Vite"],
+      live: null,
+      bullets: [
+        "QR event-ticketing system — unique passes, QR-scan entry updates attendance in real time",
       ],
     },
   },
@@ -140,14 +140,14 @@ const variants = [
     file: "Lakshya-Shahi-Resume-AI-Engineer.pdf",
     title: "AI Engineer",
     summary:
-      "Third-year B.Tech IT student at GTBIT with hands-on experience shipping AI-driven web applications — LLM-powered recommendations, speech-to-text note generation, and fully in-browser model inference. Currently interning at DRDO SAG building a real-time NOC dashboard. Comfortable with REST APIs, Git-based version control, Agile workflows, and the Software Development Lifecycle. Actively seeking AI engineering internship opportunities.",
+      "Third-year B.Tech IT student at GTBIT with hands-on experience shipping AI-driven web applications — LLM-powered recommendations, speech-to-text note generation, and evidence-constrained ensemble forecasting. Currently interning at DRDO SAG building a real-time NOC dashboard. Comfortable with REST APIs, Git-based version control, Agile workflows, and the Software Development Lifecycle. Actively seeking AI engineering internship opportunities.",
     // role-relevant projects first
-    projectOrder: ["acinsights", "weblm", "streamergpt", "devtinder", "fooddelivery"],
+    projectOrder: ["flood", "acinsights", "streamergpt", "campus", "devtinder"],
     skills: [
       ["Languages", "JavaScript (ES6+), Java, SQL, HTML5, CSS3"],
       [
         "AI & LLMs",
-        "LLM integration (Gemini API, Groq API), speech-to-text (Whisper), in-browser inference (WebLLM)",
+        "LLM integration (Gemini API, Groq API), speech-to-text (Whisper), ensemble forecasting pipelines (Python)",
       ],
       ["Frontend", "React.js, Redux, Tailwind CSS, React Router"],
       ["Backend & DB", "Node.js, Express.js, MongoDB, Socket.io, REST APIs"],
@@ -167,7 +167,7 @@ const variants = [
     title: "Backend Developer",
     summary:
       "Third-year B.Tech IT student at GTBIT with hands-on expertise in backend development using Node.js, Express.js, and MongoDB. Built secure JWT authentication, REST APIs, and real-time systems with Socket.io; currently interning at DRDO SAG building a real-time NOC dashboard with PM2-managed deployment. Shipped 5+ production-grade projects with measurable impact metrics. Comfortable with Git-based version control, Agile workflows, and the Software Development Lifecycle. Actively seeking backend development internship opportunities.",
-    projectOrder: ["devtinder", "streamergpt", "acinsights", "fooddelivery", "weblm"],
+    projectOrder: ["devtinder", "campus", "streamergpt", "flood", "acinsights"],
     skills: [
       [
         "Backend & DB",
@@ -186,8 +186,8 @@ const variants = [
     file: "Lakshya-Shahi-Resume-Frontend-Developer.pdf",
     title: "Frontend Developer",
     summary:
-      "Third-year B.Tech IT student at GTBIT with hands-on expertise in frontend development using React, Redux, and Tailwind CSS. Built interfaces that hold up under real use — a streaming app scoring 100% on Lighthouse, a search system 60% faster over 100+ entries, and a Chrome extension that survives a single-page app rewriting the DOM underneath it. Currently interning at DRDO SAG building a real-time NOC dashboard. Comfortable with REST APIs, Git-based version control, Agile workflows, and the Software Development Lifecycle. Actively seeking front-end engineering internship opportunities.",
-    projectOrder: ["streamergpt", "fooddelivery", "acinsights", "devtinder", "weblm"],
+      "Third-year B.Tech IT student at GTBIT with hands-on expertise in frontend development using React, Redux, and Tailwind CSS. Built interfaces that hold up under real use — a streaming app scoring 100% on Lighthouse, a real-time QR ticketing front end, and a Chrome extension that survives a single-page app rewriting the DOM underneath it. Currently interning at DRDO SAG building a real-time NOC dashboard. Comfortable with REST APIs, Git-based version control, Agile workflows, and the Software Development Lifecycle. Actively seeking front-end engineering internship opportunities.",
+    projectOrder: ["streamergpt", "acinsights", "campus", "devtinder", "flood"],
     skills: [
       [
         "Frontend",
@@ -299,7 +299,7 @@ function renderHtml(v) {
   body {
     font-family: "Times New Roman", Times, serif;
     font-size: 10pt;
-    line-height: 1.14;
+    line-height: 1.13;
     color: #000;
   }
   a { color: #0563c1; }
@@ -314,7 +314,7 @@ function renderHtml(v) {
   hr.rule { border: none; border-top: 0.5pt solid #bfbfbf; margin: 0 0 2pt; }
 
   /* ---- sections ---- */
-  section { margin-top: 6pt; }
+  section { margin-top: 5pt; }
   .sec-head { display: flex; align-items: center; gap: 7pt; margin-bottom: 2pt; }
   .sec-bar { width: 2.8pt; height: 20pt; background: #2563eb; flex: none; }
   h2 {
@@ -323,7 +323,7 @@ function renderHtml(v) {
   }
 
   /* ---- entries ---- */
-  .entry { margin: 0 0 4pt; break-inside: avoid; }
+  .entry { margin: 0 0 3pt; break-inside: avoid; }
   .entry:last-child { margin-bottom: 0; }
   .row { display: flex; justify-content: space-between; align-items: baseline; gap: 12pt; }
   .date { font-style: italic; color: #595959; white-space: nowrap; }
@@ -333,13 +333,13 @@ function renderHtml(v) {
   .cgpa { color: #2563eb; }
 
   ul.bullets { list-style: none; margin: 1.5pt 0 0; padding: 0 0 0 10pt; }
-  ul.bullets li { position: relative; padding-left: 10pt; margin: 1pt 0; }
+  ul.bullets li { position: relative; padding-left: 10pt; margin: 0.5pt 0; }
   ul.bullets li::before {
     content: "▸"; position: absolute; left: 0; top: 0;
     font-family: Consolas, monospace; font-size: 9.5pt; line-height: 1.14;
   }
   ul.bullets.certs { padding-left: 0; }
-  ul.bullets.certs li { margin: 1.5pt 0; }
+  ul.bullets.certs li { margin: 1pt 0; }
 
   .proj-head { margin-bottom: 0.5pt; }
   .tech { font-style: italic; }

@@ -281,23 +281,28 @@ export const projects = [
     featured: true,
   },
   {
-    name: "Food Delivery App",
+    name: "Urban Flood Nowcasting",
     blurb:
-      "A restaurant discovery interface with a dynamic search and filter system built over a live catalogue.",
-    metrics: ["60% faster search", "100+ restaurant entries"],
-    tech: ["React.js", "Redux", "Tailwind CSS", "React Router"],
-    live: "https://food-delivery-react-omega.vercel.app",
-    code: "https://github.com/lakshyashahi0712/food-delivery-react",
-    featured: false,
+      "Evidence-constrained 0–3 hour flood nowcasting and historical-replay digital twin over a real urban catchment — every output carries provenance tags and the system never fabricates missing data. Built for SIH 2026 team selection; shortlisted in the college internal round.",
+    metrics: [
+      "0–3h ensemble forecasts",
+      "Provenance-tagged outputs",
+      "SIH 2026 internal-round shortlist",
+    ],
+    tech: ["Python", "FastAPI", "WebSocket", "Docker"],
+    live: null,
+    code:
+      "https://github.com/lakshyashahi0712/sih2026-urban-flood-nowcasting",
+    featured: true,
   },
   {
-    name: "Web LLM",
+    name: "Campus Event Ticketing",
     blurb:
-      "A lightweight tool that runs large language models entirely in the browser — no server, no API key, no network round-trip.",
-    metrics: ["3+ models running offline", "Zero cloud API dependency"],
-    tech: ["JavaScript", "WebLLM API"],
+      "Complete event-management system — capacity and pricing rules, unique QR passes, and QR-scan entry that updates attendance in real time.",
+    metrics: ["Unique QR passes", "Real-time attendance"],
+    tech: ["Node.js", "Express.js", "QR codes", "Vite"],
     live: null,
-    code: "https://github.com/lakshyashahi0712/web-llm",
+    code: "https://github.com/lakshyashahi0712/campus-event-ticketing",
     featured: false,
   },
 ];
