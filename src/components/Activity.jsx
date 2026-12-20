@@ -81,7 +81,6 @@ export default function Activity() {
     <Section id="activity">
       <SectionHeader
         {...headings.activity}
-        sub="Pulled live from GitHub whenever this page loads — not a screenshot."
       />
 
       <Reveal delay={0.1}>
