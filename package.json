@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "build:resumes": "node scripts/resume-build.mjs",
     "lint": "oxlint",
     "preview": "vite preview"
   },

@@ -9,6 +9,7 @@ import Hero from "./components/Hero";
 import Marquee from "./components/Marquee";
 import Milestones from "./components/Milestones";
 import Nav from "./components/Nav";
+import { ResumePickerProvider } from "./components/ResumeModal";
 import Stack from "./components/Stack";
 import Work from "./components/Work";
 import useBootGate from "./hooks/useBootGate";
@@ -17,7 +18,7 @@ export default function App() {
   const { booted, enter } = useBootGate();
 
   return (
-    <>
+    <ResumePickerProvider>
       <AnimatePresence>
         {!booted && <BootGate key="boot" onEnter={enter} />}
       </AnimatePresence>
@@ -37,6 +38,6 @@ export default function App() {
       </main>
 
       <Footer />
-    </>
+    </ResumePickerProvider>
   );
 }

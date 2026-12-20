@@ -1,11 +1,14 @@
 import { ArrowUpRight, DownloadIcon, GitHubIcon, LinkedInIcon } from "./ui/Icons";
 import { navItems, profile } from "../data/profile";
+import useResumePicker from "../hooks/useResumePicker";
 
 /**
  * Footer. Oversized name across the bottom, faded out — the same move the
  * hero makes, closing the page with the thing it opened on.
  */
 export default function Footer() {
+  const { openResume } = useResumePicker();
+
   return (
     <footer className="relative overflow-hidden border-t border-line">
       <div aria-hidden="true" className="grid-backdrop absolute inset-0 opacity-30" />
@@ -64,14 +67,14 @@ export default function Footer() {
                 </li>
               ))}
               <li>
-                <a
-                  href={profile.resume}
-                  download
+                <button
+                  type="button"
+                  onClick={openResume}
                   className="inline-flex items-center gap-2.5 text-[15px] text-dim transition-colors hover:text-bone"
                 >
                   <DownloadIcon size={14} />
                   Resume
-                </a>
+                </button>
               </li>
             </ul>
           </div>

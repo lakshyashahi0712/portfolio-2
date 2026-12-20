@@ -2,6 +2,7 @@ import { motion } from "motion/react";
 import Backdrop from "./backdrop/Backdrop";
 import { ArrowDown, ArrowUpRight, DownloadIcon } from "./ui/Icons";
 import { backdrops, heroStats, profile } from "../data/profile";
+import useResumePicker from "../hooks/useResumePicker";
 
 const ease = [0.22, 1, 0.36, 1];
 
@@ -10,6 +11,8 @@ const ease = [0.22, 1, 0.36, 1];
  * read-out beside it, sized so it never competes.
  */
 export default function Hero() {
+  const { openResume } = useResumePicker();
+
   return (
     <section
       id="top"
@@ -106,14 +109,14 @@ export default function Hero() {
                 </span>
               </a>
 
-              <a
-                href={profile.resume}
-                download
+              <button
+                type="button"
+                onClick={openResume}
                 className="hud inline-flex items-center gap-2.5 rounded-full border border-line-bright bg-ink/40 px-5 py-3.5 text-dim backdrop-blur-sm transition-colors duration-300 hover:border-bone/40 hover:text-bone"
               >
                 <DownloadIcon size={14} />
                 Resume
-              </a>
+              </button>
             </div>
           </motion.div>
         </div>

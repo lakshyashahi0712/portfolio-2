@@ -3,12 +3,14 @@ import { AnimatePresence, motion } from "motion/react";
 import { navItems, profile } from "../data/profile";
 import useActiveSection from "../hooks/useActiveSection";
 import { CloseIcon, DownloadIcon, GitHubIcon, MenuIcon } from "./ui/Icons";
+import useResumePicker from "../hooks/useResumePicker";
 
 const sectionIds = navItems.map((n) => n.href.slice(1));
 
 export default function Nav() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
+  const { openResume } = useResumePicker();
   const active = useActiveSection(sectionIds);
 
   useEffect(() => {
@@ -93,14 +95,14 @@ export default function Nav() {
               <GitHubIcon size={15} />
             </a>
 
-            <a
-              href={profile.resume}
-              download
+            <button
+              type="button"
+              onClick={openResume}
               className="hud flex items-center gap-2 rounded-full border border-line-bright px-4 py-2.5 font-bold text-bone transition-colors duration-300 hover:border-bone/40 hover:bg-bone/5"
             >
               <DownloadIcon size={13} />
               <span className="hidden sm:inline">Resume</span>
-            </a>
+            </button>
 
             <button
               type="button"
@@ -161,14 +163,17 @@ export default function Nav() {
             </ul>
 
             <div className="relative mt-10 px-6">
-              <a
-                href={profile.resume}
-                download
+              <button
+                type="button"
+                onClick={() => {
+                  setOpen(false);
+                  openResume();
+                }}
                 className="hud flex w-full items-center justify-center gap-2 rounded-full bg-bone py-4 font-bold text-ink"
               >
                 <DownloadIcon size={14} />
                 Download resume
-              </a>
+              </button>
             </div>
           </motion.div>
         )}
