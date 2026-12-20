@@ -152,6 +152,7 @@ export default function Work() {
       </div>
 
       {/* ---- Everything else ---- */}
+      {rest.length > 0 && (
       <div className="mt-14 lg:mt-20">
         <Reveal>
           <h3 className="hud border-b border-line pb-4 text-faint">Also built</h3>
