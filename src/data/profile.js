@@ -304,7 +304,7 @@ export const projects = [
     tech: ["Node.js", "Express.js", "QR codes", "Vite"],
     live: null,
     code: "https://github.com/lakshyashahi0712/campus-event-ticketing",
-    featured: false,
+    featured: true,
   },
 ];
 
