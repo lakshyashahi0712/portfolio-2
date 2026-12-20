@@ -202,6 +202,26 @@ const variants = [
     ],
     certs: shared.certs,
   },
+  {
+    file: "Lakshya-Shahi-Resume-Full-Stack-Developer.pdf",
+    title: "Full Stack Developer",
+    summary:
+      "Third-year B.Tech IT student at GTBIT with hands-on experience shipping MERN applications end to end — React/Redux front ends over Node/Express/MongoDB APIs and real-time Socket.io systems. Currently interning at DRDO SAG building a real-time NOC dashboard with PM2-managed deployment. Comfortable with Git-based version control, Agile workflows, and the Software Development Lifecycle. Actively seeking full-stack development internship opportunities.",
+    projectOrder: ["streamergpt", "devtinder", "acinsights", "campus", "flood"],
+    skills: [
+      ["Frontend", "React.js, Redux, Tailwind CSS, React Router"],
+      [
+        "Backend & DB",
+        "Node.js, Express.js, MongoDB, Socket.io, REST APIs, JWT authentication",
+      ],
+      ["Languages", "JavaScript (ES6+), Java, SQL"],
+      [
+        "Tools",
+        "Git, GitHub, Google Cloud Platform, Agile, SDLC, Networking (OSI, NOC/SOC), Problem Solving",
+      ],
+    ],
+    certs: shared.certs,
+  },
 ];
 
 /* ------------------------------------------------------------------ */
